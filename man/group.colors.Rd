@@ -4,12 +4,14 @@
 \alias{group.colors}
 \title{Group color palette by taxonomy}
 \usage{
-group.colors(taxa, show = T)
+group.colors(taxa, show = T, palette = "default")
 }
 \arguments{
 \item{taxa}{Character string of taxon names as given in MBOcc.obj}
 
 \item{show}{Logical; show color palette as plot}
+
+\item{palette}{Character string referring to named color palettes available to grDevices}
 }
 \description{
 Generate a rainbow color palette for taxa, grouped by genus or lower.

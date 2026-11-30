@@ -139,7 +139,7 @@ const.model <- function(formula, data, assign.psi){
       pis.vec1 <- pis.logit
       pis.vec <- pis.vec1/sum(pis.vec1)
 
-      predpis.mat[i,] <- pis.vec
+      #predpis.mat[i,] <- pis.vec
     }
 
     predpis.mat <- t(apply(regs.output, 1, sweep))

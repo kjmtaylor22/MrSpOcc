@@ -4,7 +4,15 @@
 \alias{MBformat}
 \title{Format multi-species data for multi-site occupancy}
 \usage{
-MBformat(comm, meta, tax, id.vars, group.vars, zeroes = NULL, states = NULL)
+MBformat(
+  comm,
+  meta,
+  tax = NULL,
+  id.vars,
+  group.vars,
+  zeroes = NULL,
+  states = NULL
+)
 }
 \arguments{
 \item{comm}{Matrix containing all samples from all states}

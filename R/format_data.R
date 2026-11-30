@@ -13,7 +13,7 @@
 #' The community matrix should already be in binary format by the time it gets here.
 #' @export
 
-MBformat <- function(comm, meta, tax, id.vars, group.vars, zeroes=NULL, states=NULL){
+MBformat <- function(comm, meta, tax=NULL, id.vars, group.vars, zeroes=NULL, states=NULL){
 
   requireNamespace("dplyr")
 
